@@ -1,0 +1,2 @@
+N001       | Fatima Bibi          | Age: 30  | Phone: 0333-1112223  | Role: Head Nurse
+N002       | Ayesha Noor          | Age: 25  | Phone: 0311-4445556  | Role: Nurse

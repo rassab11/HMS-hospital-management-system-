@@ -1,0 +1,2 @@
+Appt[A001] Patient:P001     Doctor:D001     Date:05-05-2025 10:00 AM Status:Scheduled
+Appt[A002] Patient:P002     Doctor:D002     Date:06-05-2025 11:30 AM Status:Scheduled

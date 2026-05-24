@@ -1,0 +1,3 @@
+D001       | Dr. Ahmed Khan       | Age: 45  | Phone: 0300-1234567  | Role: Doctor
+D002       | Dr. Sara Malik       | Age: 38  | Phone: 0301-9876543  | Role: Doctor
+D003       | Dr. Usman Raza       | Age: 52  | Phone: 0321-5554433  | Role: Doctor
